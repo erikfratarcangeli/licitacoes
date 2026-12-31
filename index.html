@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://bxbbykfvyyemycmvrsuj.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>BF Licitações</title>
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="pular" href="#tela">Ir para o conteúdo</a>
+<header id="topo" hidden>
+  <b class="marca">BF <span>Licitações</span></b>
+  <nav id="menu" aria-label="Principal"></nav>
+  <div class="conta"><span id="quem"></span><button type="button" id="sair">Sair</button></div>
+</header>
+<p id="aviso" role="status" aria-live="polite" hidden></p>
+<main id="tela" tabindex="-1"><p class="vazio">Carregando…</p></main>
+<dialog id="det" aria-labelledby="det-titulo"></dialog>
+<noscript>Este sistema precisa de JavaScript ligado no navegador.</noscript>
+<script src="config.js"></script>
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
